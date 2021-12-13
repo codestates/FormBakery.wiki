@@ -8,7 +8,7 @@
   - [Requirements](https://github.com/codestates/FormBakery/wiki/Requirements)
   - [DB schema](https://github.com/codestates/FormBakery/wiki/DB-Schema)
   - [Prototype](https://github.com/codestates/FormBakery/wiki/Prototype)
-  - [Wireframe]
+  - [Wireframe](https://github.com/codestates/FormBakery/wiki/Wireframe)
   - [UI Design]
   - [Final App View]
   - [API]
