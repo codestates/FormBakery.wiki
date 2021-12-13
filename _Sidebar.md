@@ -1,7 +1,7 @@
 - [홈](https://github.com/codestates/FormBakery/wiki)
 
 - 팀
-  - Worklog
+  - [Worklog](https://github.com/codestates/FormBakery/wiki/Worklog)
   - Team Rule
 
 - 기획
