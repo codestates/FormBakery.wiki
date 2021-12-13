@@ -14,6 +14,6 @@
   - [API](https://github.com/codestates/FormBakery/wiki/API)
   - [FlowChart](https://github.com/codestates/FormBakery/wiki/FlowChart)
 
-- [기술 에퍼런스]
+- [기술 에퍼런스](https://github.com/codestates/FormBakery/wiki/References)
 
 - [SideBar Guide Reference]
