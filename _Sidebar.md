@@ -11,7 +11,7 @@
   - [Wireframe](https://github.com/codestates/FormBakery/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/FormBakery/wiki/UI-Design)
   - [Final App View](https://github.com/codestates/FormBakery/wiki/Finam-App-View)
-  - [API]
+  - [API](https://github.com/codestates/FormBakery/wiki/API)
   - [FlowChart]
 
 - [기술 에퍼런스]
