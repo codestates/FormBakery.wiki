@@ -1,5 +1,19 @@
 - 홈
 
 - 팀
-  - worklog
+  - Worklog
   - Team Rule
+
+- 기획
+  - Requirements
+  - DB schema
+  - Prototype
+  - Wireframe
+  -UI Design
+  - Final App View
+  - API
+  - FlowChart
+
+- 기술 에퍼런스
+
+- SideBar Guide Reference
