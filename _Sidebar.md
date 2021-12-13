@@ -9,7 +9,7 @@
   - [DB schema](https://github.com/codestates/FormBakery/wiki/DB-Schema)
   - [Prototype](https://github.com/codestates/FormBakery/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/FormBakery/wiki/Wireframe)
-  - [UI Design]
+  - [UI Design](https://github.com/codestates/FormBakery/wiki/UI-Design)
   - [Final App View]
   - [API]
   - [FlowChart]
