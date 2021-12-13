@@ -5,7 +5,7 @@
   - [Team Rule](https://github.com/codestates/FormBakery/wiki/Team-Rule)
 
 - 기획
-  - [Requirements]
+  - [Requirements](https://github.com/codestates/FormBakery/wiki/Requirements)
   - [DB schema]
   - [Prototype]
   - [Wireframe]
