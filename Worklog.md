@@ -9,6 +9,7 @@
 - **Stack:**
 - **Contributions**
   - **Basic**
+    - 아이디어 기획
   - **Front**
   - **Back**
     -폼(설문) 작성 요청 PUT
@@ -32,6 +33,7 @@
 - **Stack:**
 - **Contributions**
   - **Basic**
+    - 아이디어 기획
   - **Front**
   - **Back**
 
@@ -48,6 +50,7 @@
 - **Stack:**
 - **Contributions**
   - **Basic**
+    - 아이디어 기획
   - **Front**
   - **Back**
     - 로그인 요청 POST
