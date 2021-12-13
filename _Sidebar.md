@@ -12,7 +12,7 @@
   - [UI Design](https://github.com/codestates/FormBakery/wiki/UI-Design)
   - [Final App View](https://github.com/codestates/FormBakery/wiki/Finam-App-View)
   - [API](https://github.com/codestates/FormBakery/wiki/API)
-  - [FlowChart]
+  - [FlowChart](https://github.com/codestates/FormBakery/wiki/FlowChart)
 
 - [기술 에퍼런스]
 
