@@ -7,7 +7,7 @@
 - 기획
   - [Requirements](https://github.com/codestates/FormBakery/wiki/Requirements)
   - [DB schema](https://github.com/codestates/FormBakery/wiki/DB-Schema)
-  - [Prototype]
+  - [Prototype](https://github.com/codestates/FormBakery/wiki/Prototype)
   - [Wireframe]
   - [UI Design]
   - [Final App View]
