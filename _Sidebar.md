@@ -2,18 +2,18 @@
 
 - 팀
   - [Worklog](https://github.com/codestates/FormBakery/wiki/Worklog)
-  - Team Rule
+  - [Team Rule](https://github.com/codestates/FormBakery/wiki/Team-Rule)
 
 - 기획
-  - Requirements
-  - DB schema
-  - Prototype
-  - Wireframe
-  -UI Design
-  - Final App View
-  - API
-  - FlowChart
+  - [Requirements]
+  - [DB schema]
+  - [Prototype]
+  - [Wireframe]
+  - [UI Design]
+  - [Final App View]
+  - [API]
+  - [FlowChart]
 
-- 기술 에퍼런스
+- [기술 에퍼런스]
 
-- SideBar Guide Reference
+- [SideBar Guide Reference]
