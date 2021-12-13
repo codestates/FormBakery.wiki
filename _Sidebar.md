@@ -10,7 +10,7 @@
   - [Prototype](https://github.com/codestates/FormBakery/wiki/Prototype)
   - [Wireframe](https://github.com/codestates/FormBakery/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/FormBakery/wiki/UI-Design)
-  - [Final App View]
+  - [Final App View](https://github.com/codestates/FormBakery/wiki/Finam-App-View)
   - [API]
   - [FlowChart]
 
