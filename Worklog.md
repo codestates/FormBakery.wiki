@@ -39,6 +39,14 @@
     - Wireframe 작성
     - 로고 디자인
   - **Front**
+    - 구조 설계
+    - Common Element 설계
+    - CSR, SSR 검토
+    - TypeScript 적용 및 설계
+    - hooks, router 설계
+    - jsx작성 및 렌더링
+    - axios 서버통신, API 적용
+    - css, js 적용
   - **Back**
 
 </div>
