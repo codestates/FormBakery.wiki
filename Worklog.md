@@ -10,6 +10,8 @@
 - **Contributions**
   - **Basic**
     - 아이디어 기획
+    - DB 작성
+    - API 작성
   - **Front**
   - **Back**
     -폼(설문) 작성 요청 PUT
@@ -35,6 +37,8 @@
   - **Basic**
     - 아이디어 기획
   - **Front**
+    - Wireframe 작성
+    - 로고 디자인
   - **Back**
 
 </div>
@@ -51,6 +55,8 @@
 - **Contributions**
   - **Basic**
     - 아이디어 기획
+    - DB 작성
+    - API 작성
   - **Front**
   - **Back**
     - 로그인 요청 POST
