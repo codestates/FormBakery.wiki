@@ -68,6 +68,7 @@
   - **Front**
   - **Back**
     - 로그인 요청 POST
+    - 로그아웃 요청 POST
     - 회원가입 요청 PUT 
     - 회원 정보 수정 요청 PUT
     - 회원 탈퇴 요청 DELETE
