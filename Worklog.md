@@ -36,9 +36,9 @@
 - **Contributions**
   - **Basic**
     - 아이디어 기획
-  - **Front**
     - Wireframe 작성
     - 로고 디자인
+  - **Front**
   - **Back**
 
 </div>
