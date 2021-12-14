@@ -13,11 +13,11 @@ _**FormBakery**_ 를 활용하여 복잡한 설문조사지를 3분만에 만들
 _**FormBakery**_ 입니다 :)
 
 ## Tech Stack
-- 프론트: React, React-axios, React-hooks, React-router, Typescript, Sass, Javascript, HTML, CSS
+- Front-End: React, React-axios, React-hooks, React-router, Typescript, Sass, Javascript, HTML, CSS
 
-- 백: Node.js, Express, MySQL, Sequelize, Oauth, JWT
+- Back-End: Node.js, Express, MySQL, Sequelize, Oauth, JWT
 
-- 배포: AWS(EC2, S3, pipeline, RDS, loadbalancer, Route53)
+- Deployment: AWS(EC2, S3, pipeline, RDS, loadbalancer, Route53)
 
 ## TEAM CodeBaker
 코드스테이츠 34기 2주프로젝트를 통해 결성된 팀입니다!
