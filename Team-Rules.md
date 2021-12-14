@@ -39,6 +39,13 @@
 
 # 브랜치 이름 형식
 
+# 함수 & 변수 이름 - Camel-case
+- clientLogin
+
+# 파일 & 생성자 이름 - Pascal-case
+- ClientSide
+
+# 폴더명 - 전부 소문자
 
 # Node & NPM 버전 통일
 - Node v16.13.1
