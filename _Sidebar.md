@@ -2,7 +2,7 @@
 
 - 팀
   - [Worklog](https://github.com/codestates/FormBakery/wiki/Worklog)
-  - [Team Rule](https://github.com/codestates/FormBakery/wiki/Team-Rule)
+  - [Team Rules](https://github.com/codestates/FormBakery/wiki/Team-Rules)
 
 - 기획
   - [Requirements](https://github.com/codestates/FormBakery/wiki/Requirements)
