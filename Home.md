@@ -1,7 +1,7 @@
 # FormBakery
 
 ## LOGO
-로고 이미지.png
+[!image](https://cdn.discordapp.com/attachments/919801014239002675/921365904011456543/KakaoTalk_Photo_2021-12-17-20-37-03.jpeg)
 
 ## About
 각 기업, 개인들을 대상으로 설문조사를 진행하고 분석할때 어려움을 겪었던 경험이 있나요?
