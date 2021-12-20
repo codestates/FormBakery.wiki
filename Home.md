@@ -38,6 +38,10 @@ TEAM CodeBaker는 코드스테이츠 34기 2주프로젝트를 통해 결성된 
 
 #### 🧑🏻‍💻 [Jang SaeJin (Front-End)](https://github.com/JangSeBaRi)
 
-## Reference
-- 구글 설문지 https://www.google.com/intl/ko_kr/forms/about/
+## Back-End API Reference
+
+Reference: [Form Bakery API Docs](https://codebaker.gitbook.io/api-docs/b96lnOebJuI9fFbPcJmi/)
+
+## FormBakery Reference
+Reference: [Google 설문지](https://www.google.com/intl/ko_kr/forms/about/)
 
