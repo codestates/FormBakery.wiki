@@ -32,6 +32,16 @@ _**FormBakery**_ 입니다 :)
 
 빵을 굽는 제빵사처럼 코드를 맛있게 만들어보겠다는 의미에서 _"CodeBakery"_ 라고 팀명을 정했습니다!
 
-- 박남수 [PARKNAMSU](https://github.com/PARKNAMSU)
-- 장세진 [JangSeBaRi](https://github.com/JangSeBaRi)
-- 정수비 [JeongSubi](https://github.com/JeongSubi)
+#### [Jeong Subi(Team Leader)](https://github.com/JeongSubi)👩🏼‍💻
+  * Team Management
+  * Back-End Development
+  * DataBase Structure Design
+
+#### [Park Namsu](https://github.com/PARKNAMSU)👨🏻‍💻
+  * Back-End Development
+  * AWS EC2,RDS Setting
+  * DataBase Structure Design
+
+#### [Jang SaeJin](https://github.com/JangSeBaRi)🧑🏻‍💻
+  * Page Design
+  * Front-End Development
