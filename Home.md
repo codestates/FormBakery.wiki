@@ -19,6 +19,8 @@ _**FormBakery**_ 입니다 :)
 
 - Deployment: AWS(EC2, S3, RDS, loadbalancer, Route53)
 
+![image](https://user-images.githubusercontent.com/62639722/146731512-946e861c-b659-420c-9203-4a01f3357885.png)
+
 ## TEAM CodeBaker
 코드스테이츠 34기 2주프로젝트를 통해 결성된 팀입니다!
 
