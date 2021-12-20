@@ -1,4 +1,4 @@
-# FormBakery
+# 📝FormBakery🍞
 
 ## LOGO
 <img src="https://cdn.discordapp.com/attachments/919801014239002675/921365904011456543/KakaoTalk_Photo_2021-12-17-20-37-03.jpeg" width="300" height="300"></img>
@@ -10,6 +10,15 @@ _**FormBakery**_ 를 활용하여 복잡한 설문조사지를 3분만에 만들
 "빠르고 간편하게 설문조사를 진행하고 분석할수있는 웹 어플리케이션"
 
 _**FormBakery**_ 입니다 :)
+
+## **_FormBakery_** 에서 사용할 수 있는 기능들을 소개합니다!👐🏻
+
+* 회원가입을 하지 않아도 깃허브, 카카오톡 소셜로그인을 통해 쉽게 접속할 수 있어요.
+* 간편한 설문 조사 양식을 만들 수 있어요.
+* 객관식, 주관식, 그리드 등 다양한 질문 형식들을 생성할 수 있어요.
+* 이메일과 링크를 통해 손쉽게 배포해 보세요.
+* 작성된 데이터를 가지고 통계를 확인할 수 있어요.
+* 자신이 생성하고 답한 설문들을 한번에 모아 볼 수 있어요.
 
 ## Tech Stack
 - Front-End: React, React-axios, React-hooks, React-router, Typescript, Sass, Javascript, HTML, CSS
