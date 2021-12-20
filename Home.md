@@ -32,11 +32,11 @@ TEAM CodeBaker는 코드스테이츠 34기 2주프로젝트를 통해 결성된 
 
 빵을 굽는 제빵사처럼 코드를 맛있게 만들어보겠다는 의미에서 _"CodeBakery"_ 라고 팀명을 정했습니다!
 
-#### [Jeong Subi(Team Leader)](https://github.com/JeongSubi)👩🏼‍💻
+#### 👩🏼‍💻[Jeong Subi(Team Leader)](https://github.com/JeongSubi)
 
-#### [Park Namsu](https://github.com/PARKNAMSU)👨🏻‍💻
+#### 👨🏻‍💻[Park Namsu](https://github.com/PARKNAMSU)
 
-#### [Jang SaeJin](https://github.com/JangSeBaRi)🧑🏻‍💻
+#### 🧑🏻‍💻[Jang SaeJin](https://github.com/JangSeBaRi)
 
 ## Reference
 - 구글 설문지 https://www.google.com/intl/ko_kr/forms/about/
