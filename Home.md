@@ -17,7 +17,7 @@ _**FormBakery**_ 입니다 :)
 
 - Back-End: Node.js, Express, MySQL, Sequelize, Oauth, JWT
 
-- Deployment: AWS(EC2, S3, pipeline, RDS, loadbalancer, Route53)
+- Deployment: AWS(EC2, S3, RDS, loadbalancer, Route53)
 
 ## TEAM CodeBaker
 코드스테이츠 34기 2주프로젝트를 통해 결성된 팀입니다!
