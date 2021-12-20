@@ -78,7 +78,30 @@ hotfix|hotfix|이슈번호 -> hotfix/#911|메인에 병합
 
 # PR 형식
 
+```js
+[Client / Server / Common] Add / Delete / Update (기능명) feature  
+```
+
+```js
+### PR 타입
+- [ ] 기능 추가
+- [ ] 기능 삭제
+- [ ] 기능 수정 
+- [ ] 의존성, 환경 변수, 빌드 업데이트
+
+### 반영 브랜치
+- [ ] feature/기능별 -> dev
+
+### 변경 사항
+ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
+
+### 테스트 결과
+ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 동작해야 합니다. 결과물에 대한 스크린샷, GIF, 혹은 라이브 데모가 가능하도록 샘플A
+```
 # Issue 형식
+- [title] / body
+- Issue Card
+- Issue Card Title 형식 : [Task] 태스크 내용 / assignee 이름
 
 # 함수 & 변수 이름 - Camel-case
 - clientLogin
