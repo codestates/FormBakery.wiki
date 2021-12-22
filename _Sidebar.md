@@ -1,10 +1,11 @@
-- [홈](https://github.com/codestates/FormBakery/wiki)
+- INTRODUCTION
+  - [CodeBakery](https://github.com/codestates/FormBakery/wiki)
 
-- 팀
+- TEAM
   - [Worklog](https://github.com/codestates/FormBakery/wiki/Worklog)
   - [Team Rules](https://github.com/codestates/FormBakery/wiki/Team-Rules)
 
-- 기획
+- ABOUT PROJECT
   - [Requirements](https://github.com/codestates/FormBakery/wiki/Requirements)
   - [DB schema & API doc](https://github.com/codestates/FormBakery/wiki/DB-Schema-&-API)
   - [Wireframe](https://github.com/codestates/FormBakery/wiki/Wireframe)
