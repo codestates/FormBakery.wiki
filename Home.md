@@ -23,7 +23,6 @@ _**FormBakery**_ 입니다 :)
 * 자신이 생성하고 답한 설문들을 한번에 모아 볼 수 있어요.
 
 👉🏻 [FromBakery 사이트 바로가기]()  
-👉🏻 [FormBakery 프로젝트 위키 바로가기](https://github.com/codestates/FormBakery/wiki)
 
 # TECH STACK
 - Front-End:  
