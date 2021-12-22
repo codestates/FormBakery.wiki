@@ -5,3 +5,4 @@
 [Database Diagram Link](https://dbdiagram.io/d/61c07f383205b45b73c5a183)
 
 # API 
+[CodeBakery API GitBook 바로가기](https://codebaker.gitbook.io/api-docs/b96lnOebJuI9fFbPcJmi/)
