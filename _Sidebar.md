@@ -10,7 +10,6 @@
   - [DB schema & API doc](https://github.com/codestates/FormBakery/wiki/DB-Schema-&-API)
   - [Wireframe](https://github.com/codestates/FormBakery/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/FormBakery/wiki/UI-Design)
-  - [Final App View](https://github.com/codestates/FormBakery/wiki/Finam-App-View)
   - [API](https://github.com/codestates/FormBakery/wiki/API)
   - [FlowChart](https://github.com/codestates/FormBakery/wiki/FlowChart)
 
