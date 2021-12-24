@@ -2,10 +2,10 @@
 
 ## Landing Page
 ![](https://cdn.discordapp.com/attachments/919801014239002675/923741064580464661/2021-12-24_9.55.05.png)
-<img src="https://cdn.discordapp.com/attachments/919801014239002675/923741064580464661/2021-12-24_9.55.05.png" width="1000" height="700"></img>
 
 ## Login & Logout
-![](https://cdn.discordapp.com/attachments/882266825101049876/920139435000070154/unknown.png)
+![](https://cdn.discordapp.com/attachments/919801014239002675/923742933491007539/2021-12-24_10.00.35.png)
+![](https://cdn.discordapp.com/attachments/919801014239002675/923742893066309662/2021-12-24_10.00.58.png)
 
 ## Sign up, Renew password
 ![](https://cdn.discordapp.com/attachments/882266825101049876/920139447222272010/unknown.png)
