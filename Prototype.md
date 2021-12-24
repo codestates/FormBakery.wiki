@@ -1,7 +1,7 @@
 # Prototype
 
 ## Landing Page
-![](https://discord.com/channels/@me/919801014239002675/923739552911339570)
+![](https://cdn.discordapp.com/attachments/919801014239002675/923741064580464661/2021-12-24_9.55.05.png)
 
 ## Index
 ![](https://cdn.discordapp.com/attachments/882266825101049876/920139425445445682/unknown.png)
