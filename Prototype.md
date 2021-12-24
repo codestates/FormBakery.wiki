@@ -14,3 +14,5 @@
 ## Update User Info (name, nickname, profilePicture, password)
 ![](https://cdn.discordapp.com/attachments/916188054576844830/923749044688388166/2021-12-24_10.28.16.png)
 ![](https://cdn.discordapp.com/attachments/916188054576844830/923749044449316944/2021-12-24_10.28.27.png)
+
+## 
