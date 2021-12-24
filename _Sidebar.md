@@ -8,9 +8,9 @@
 - ABOUT PROJECT
   - [Requirements](https://github.com/codestates/FormBakery/wiki/Requirements)
   - [DB schema & API doc](https://github.com/codestates/FormBakery/wiki/DB-Schema-&-API)
+  - [FlowChart](https://github.com/codestates/FormBakery/wiki/FlowChart)
   - [Prototype](https://github.com/codestates/FormBakery/wiki/Prototype)
   - [API](https://github.com/codestates/FormBakery/wiki/API)
-  - [FlowChart](https://github.com/codestates/FormBakery/wiki/FlowChart)
 
 - TECH REFERENCES
   - [TECH REFERENCES](https://github.com/codestates/FormBakery/wiki/References)
