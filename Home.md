@@ -39,10 +39,10 @@ _**FormBakery**_ 입니다 :)
 `RDS` `Route53` `S3` `EC2` `Load balancer` `cloudfront`
 
 
-
 ![image](https://cdn.discordapp.com/attachments/916188054576844830/923396918187544616/undefined.png)  
 
 <br>
+
 # TEAM CodeBaker
 <img src="https://cdn.discordapp.com/attachments/870468027773251616/923224816339783690/KakaoTalk_Photo_2021-12-22-23-44-50.jpeg" width="320" height="90"></img>
 
@@ -52,6 +52,8 @@ TEAM CodeBaker는 코드스테이츠 34기 2주프로젝트를 통해 결성된 
 |[Jeong Subi](https://github.com/JeongSubi)|[Park Namsu](https://github.com/PARKNAMSU)|[Jang SaeJin](https://github.com/JangSeBaRi)|
 |-----|-----|-----|
 |Back-End|Front-End|Back-End|
+
+<br>
 
 # REFERENCES
 👉🏻 Back-End API Infomation: [Form Bakery API Docs](https://codebaker.gitbook.io/api-docs/b96lnOebJuI9fFbPcJmi/)  
