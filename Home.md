@@ -53,7 +53,7 @@ TEAM CodeBaker는 코드스테이츠 34기 2주프로젝트를 통해 결성된 
 
 |[Jeong Subi](https://github.com/JeongSubi)|[Park Namsu](https://github.com/PARKNAMSU)|[Jang SaeJin](https://github.com/JangSeBaRi)|
 |-----|-----|-----|
-|Back-End|Front-End|Back-End|
+|Back-End|Back-End|Front-End|
 
 <br>
 
